@@ -1,0 +1,426 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AAA00001 /* tzmateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA00011 /* tzmateApp.swift */; };
+		AAA00002 /* TimezoneViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA00012 /* TimezoneViewModel.swift */; };
+		AAA00003 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA00013 /* MainView.swift */; };
+		AAA00004 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA00014 /* SettingsView.swift */; };
+		AAA00005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAA00015 /* Assets.xcassets */; };
+		AAA00006 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA00018 /* AppDelegate.swift */; };
+		AAA00007 /* TimezoneInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA00019 /* TimezoneInfo.swift */; };
+		AAA00008 /* ClockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0001A /* ClockService.swift */; };
+		AAA00009 /* TimezoneStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0001B /* TimezoneStore.swift */; };
+		AAA0000A /* TimezoneRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0001C /* TimezoneRowView.swift */; };
+		AAA0000B /* TimezoneToggleRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0001D /* TimezoneToggleRow.swift */; };
+		AAA0000C /* AboutContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0001E /* AboutContent.swift */; };
+		AAA0000D /* ReferenceDateParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA0001F /* ReferenceDateParser.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		AAA00010 /* tzmate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = tzmate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AAA00011 /* tzmateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = tzmateApp.swift; sourceTree = "<group>"; };
+		AAA00012 /* TimezoneViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimezoneViewModel.swift; sourceTree = "<group>"; };
+		AAA00013 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		AAA00014 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		AAA00015 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AAA00016 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AAA00017 /* tzmate.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = tzmate.entitlements; sourceTree = "<group>"; };
+		AAA00018 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AAA00019 /* TimezoneInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimezoneInfo.swift; sourceTree = "<group>"; };
+		AAA0001A /* ClockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockService.swift; sourceTree = "<group>"; };
+		AAA0001B /* TimezoneStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimezoneStore.swift; sourceTree = "<group>"; };
+		AAA0001C /* TimezoneRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimezoneRowView.swift; sourceTree = "<group>"; };
+		AAA0001D /* TimezoneToggleRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimezoneToggleRow.swift; sourceTree = "<group>"; };
+		AAA0001E /* AboutContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutContent.swift; sourceTree = "<group>"; };
+		AAA0001F /* ReferenceDateParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferenceDateParser.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AAA00020 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AAA00030 = {
+			isa = PBXGroup;
+			children = (
+				AAA00031 /* tzmate */,
+				AAA00032 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AAA00031 /* tzmate */ = {
+			isa = PBXGroup;
+			children = (
+				AAA00033 /* App */,
+				AAA00034 /* Models */,
+				AAA00035 /* Services */,
+				AAA00036 /* ViewModels */,
+				AAA00037 /* Views */,
+				AAA00038 /* Resources */,
+				AAA00039 /* Support */,
+			);
+			path = tzmate;
+			sourceTree = "<group>";
+		};
+		AAA00033 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				AAA00011 /* tzmateApp.swift */,
+				AAA00018 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AAA00034 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				AAA00019 /* TimezoneInfo.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AAA00035 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0001A /* ClockService.swift */,
+				AAA0001F /* ReferenceDateParser.swift */,
+				AAA0001B /* TimezoneStore.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AAA00036 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				AAA00012 /* TimezoneViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AAA00037 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				AAA00013 /* MainView.swift */,
+				AAA0001C /* TimezoneRowView.swift */,
+				AAA00014 /* SettingsView.swift */,
+				AAA0001D /* TimezoneToggleRow.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AAA00038 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AAA00015 /* Assets.xcassets */,
+				AAA00016 /* Info.plist */,
+				AAA00017 /* tzmate.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AAA00039 /* Support */ = {
+			isa = PBXGroup;
+			children = (
+				AAA0001E /* AboutContent.swift */,
+			);
+			path = Support;
+			sourceTree = "<group>";
+		};
+		AAA00032 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AAA00010 /* tzmate.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AAA00040 /* tzmate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AAA00050 /* Build configuration list for PBXNativeTarget "tzmate" */;
+			buildPhases = (
+				AAA00041 /* Sources */,
+				AAA00020 /* Frameworks */,
+				AAA00042 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = tzmate;
+			productName = tzmate;
+			productReference = AAA00010 /* tzmate.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AAA00060 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					AAA00040 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = AAA00061 /* Build configuration list for PBXProject "tzmate" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AAA00030;
+			productRefGroup = AAA00032 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AAA00040 /* tzmate */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AAA00042 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAA00005 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAA00041 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAA00001 /* tzmateApp.swift in Sources */,
+				AAA00002 /* TimezoneViewModel.swift in Sources */,
+				AAA00003 /* MainView.swift in Sources */,
+				AAA00004 /* SettingsView.swift in Sources */,
+				AAA00006 /* AppDelegate.swift in Sources */,
+				AAA00007 /* TimezoneInfo.swift in Sources */,
+				AAA00008 /* ClockService.swift in Sources */,
+				AAA00009 /* TimezoneStore.swift in Sources */,
+				AAA0000A /* TimezoneRowView.swift in Sources */,
+				AAA0000B /* TimezoneToggleRow.swift in Sources */,
+				AAA0000C /* AboutContent.swift in Sources */,
+				AAA0000D /* ReferenceDateParser.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		AAA00070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AAA00071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		AAA00072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = tzmate/Resources/tzmate.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = tzmate/Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ri5ha6h.tzmate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		AAA00073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = tzmate/Resources/tzmate.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = tzmate/Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ri5ha6h.tzmate;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AAA00050 /* Build configuration list for PBXNativeTarget "tzmate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAA00072 /* Debug */,
+				AAA00073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AAA00061 /* Build configuration list for PBXProject "tzmate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AAA00070 /* Debug */,
+				AAA00071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AAA00060 /* Project object */;
+}

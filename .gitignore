@@ -1,0 +1,13 @@
+# Xcode build output
+/build
+/dist
+
+# Release artifacts
+*.dmg
+
+# Xcode user-specific files
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
